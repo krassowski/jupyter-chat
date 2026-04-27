@@ -318,8 +318,8 @@ const docFactories: JupyterFrontEndPlugin<ChatWidgetFactory> = {
     selectionWatcher: ISelectionWatcher | null,
     settingRegistry: ISettingRegistry | null,
     themeManager: IThemeManager | null,
-    toolbarRegistry: IToolbarWidgetRegistry | null,
     translator_: ITranslator | null,
+    toolbarRegistry: IToolbarWidgetRegistry | null,
     welcomeMessage: string
   ): ChatWidgetFactory => {
     const translator = translator_ ?? nullTranslator;

@@ -72,6 +72,7 @@ export function ChatBody(props: Chat.IChatProps): JSX.Element {
   return (
     <ChatReactContext.Provider value={contextValue}>
       <ChatMessages />
+      <p>test</p>
       <ChatInput
         sx={{
           paddingLeft: horizontalPadding,
